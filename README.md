@@ -79,6 +79,7 @@ Bottom line: *break it on purpose* so you can **trust it in production**.
 - **Gremlin Reliability Intelligence (discussion)** — AI + chaos to guide experiments. <https://tfir.io/breaking-systems-to-build-better-ones-how-ai-is-reshaping-chaos-engineering/>
 - **Adrian Hornsby (interview)** — Prevention paradox in chaos practice. <https://steadybit.com/talks-and-chats/experiments-in-chaos-with-benjamin-wilms-episode-1-adrian-hornsby/>
 - **BMW Group’s Chaos Journey (AWS)** — Programmatic CE in the enterprise. <https://aws.amazon.com/blogs/industries/engineering-resilient-systems-bmw-groups-chaos-engineering-journey-and-insights/>
+- [Document grounding for AI assistants](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/cohere-document-grounding) — Compares how a fixed set of policy answers is evaluated with and without a document-grounding check, including a false alert.
 
 ## Foundations (Chaos Engineering)
 - **Netflix — Simian Army/Chaos Monkey (origin)**. <https://techblog.netflix.com/2011/07/netflix-simian-army.html>
